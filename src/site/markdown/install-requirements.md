@@ -1,7 +1,7 @@
 <h3><u>Manuelle Installation des Betriebssystems für den AKTIN-Applikationsserver</u></h3>
 Grundsätzlich ist die Software auf allen Linux-Systemen verwendbar. Für eine manuelle Installation anderer Linux-Distributionen empfehlen wir eine Anpassung der gelieferten Skripte. Sollten Sie dazu Fragen haben, wenden Sie sich gerne an uns unter [it-support@aktin.org](mailto:it-support@aktin.org).
 
-Für Ubuntu Server 20.04 LTS werden Skripte für eine automatische Installation und Konfiguration bereitgestellt. Es wird an dieser Stelle explizit darauf verwiesen, dass das Installationsskript aktuell nur mit Ubuntu Server 20.04 LTS getestet wurde.
+Für Ubuntu Server 24.04 LTS werden Skripte für eine automatische Installation und Konfiguration bereitgestellt. Es wird an dieser Stelle explizit darauf verwiesen, dass das Installationsskript aktuell nur mit Ubuntu Server 24.04 LTS getestet wurde.
 <br></br>
 
 <h4>Nachfolgende Hinweise zur Installation</h4>
@@ -11,7 +11,7 @@ Für Ubuntu Server 20.04 LTS werden Skripte für eine automatische Installation 
 
 <h5>1. Download der Installationsdatei</h5>
 
-Für eine Neuinstallation wird [Ubuntu Server 22.04 LTS](https://ubuntu.com/download/server) empfohlen. Dabei handelt es sich um eine minimalistische Ubuntu-Version, optimiert für das Betreiben von Servern. Unter dem angegebenen Link finden Sie die Möglichkeit, eine `.iso`-Datei herunterzuladen. Diese Datei muss anschließend auf ein Installationsmedium (CD oder bootfähiger USB-Stick) kopiert werden und kann dann genutzt werden, um auf einem gegebenen System Ubuntu zu installieren.
+Für eine Neuinstallation wird [Ubuntu Server 24.04 LTS](https://ubuntu.com/download/server) empfohlen. Dabei handelt es sich um eine minimalistische Ubuntu-Version, optimiert für das Betreiben von Servern. Unter dem angegebenen Link finden Sie die Möglichkeit, eine `.iso`-Datei herunterzuladen. Diese Datei muss anschließend auf ein Installationsmedium (CD oder bootfähiger USB-Stick) kopiert werden und kann dann genutzt werden, um auf einem gegebenen System Ubuntu zu installieren.
 <br></br>
 
 <h5>2. Welcome!</h5>

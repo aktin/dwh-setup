@@ -1,5 +1,5 @@
 <h3><u>Installation und Konfiguration des AKTIN Data Warehouse</u></h3>
- Auf dieser Seite wird der Prozess der Installation und Konfiguration des AKTIN DWH beschrieben. Die AKTIN-DWH-Software steht derzeit nur als Debian Paket zur Verfügung und wurde nur unter Ubuntu 20.04 Server LTS getestet. Wenn Sie eine andere Distribution verwenden möchten, kontaktieren Sie den [AKTIN IT-Support](mailto:it-support@aktin.org). Bei einer Neuinstallation beachten Sie bitte die Hinweise unter der Seite [Server-Installation](install-requirements.html).
+ Auf dieser Seite wird der Prozess der Installation und Konfiguration des AKTIN DWH beschrieben. Die AKTIN-DWH-Software steht derzeit nur als Debian Paket zur Verfügung und wurde nur unter Ubuntu 24.04 Server LTS getestet. Wenn Sie eine andere Distribution verwenden möchten, kontaktieren Sie den [AKTIN IT-Support](mailto:it-support@aktin.org). Bei einer Neuinstallation beachten Sie bitte die Hinweise unter der Seite [Server-Installation](install-requirements.html).
 
 <!--  MACRO{toc|section=0|fromDepth=2|toDepth=6} -->
 <br></br>
@@ -79,7 +79,7 @@ Anschließend können Sie die Repository-Quelle einbinden:
 echo "deb https://www.na-register.de/software/repo/org/apt jammy main" | sudo tee /etc/apt/sources.list.d/aktin.list
 ```
 
-**Hinweis**: Das Paket wurde nur mit Ubuntu 22.04 LTS getestet und verifiziert.
+**Hinweis**: Das Paket wurde nur mit Ubuntu 24.04 LTS getestet und verifiziert. Die Pakete sind distributionsunabhängig, daher wird die Repository-Quelle `jammy` auch unter Ubuntu 24.04 verwendet.
 
 <br></br>
 
@@ -115,12 +115,12 @@ Insgesamt werden im Laufe der Installation folgende Pakete installiert und konfi
   </tr>
   <tr>
     <td>Postgres Datenbank Server</td>
-    <td>14.15</td>
-    <td>postgresql-14</td>
+    <td>16.15</td>
+    <td>postgresql-16</td>
   </tr>
   <tr>
     <td>Apache2</td>
-    <td>2.4.52</td>
+    <td>2.4.58</td>
     <td>apache2</td>
   </tr>
   <tr>
@@ -130,7 +130,7 @@ Insgesamt werden im Laufe der Installation folgende Pakete installiert und konfi
   </tr>
   <tr>
     <td>PHP</td>
-    <td>8.1.2</td>
+    <td>8.3.6</td>
     <td><p>php</p>
     <p>php-common</p>
     <p>libapache2-mod-php</p>
@@ -138,7 +138,7 @@ Insgesamt werden im Laufe der Installation folgende Pakete installiert und konfi
   </tr>
   <tr>
     <td>R</td>
-    <td>4.1.2</td>
+    <td>4.3.3</td>
     <td><p>r-base-core</p>
     <p>r-cran-xml</p>
     <p>r-cran-lattice</p>
@@ -149,7 +149,7 @@ Insgesamt werden im Laufe der Installation folgende Pakete installiert und konfi
   </tr>
   <tr>
     <td>Python</td>
-    <td>3.10.12</td>
+    <td>3.12.3</td>
     <td><p>python3</p>
     <p>python3-pandas</p>
     <p>python3-numpy</p>

@@ -24,16 +24,16 @@
 		<!-- version number to use in scripts -->
 		<version_java>11</version_java>
 		<version_wildfly>22.0.1.Final</version_wildfly>
-		<version_postgresql>14</version_postgresql>
+		<version_postgresql>16</version_postgresql>
 		<version_jdbc_driver>42.7.4</version_jdbc_driver>
-		<version_apache2>apache2 2.4.52-1ubuntu4</version_apache2>
+		<version_apache2>apache2 2.4.58-1ubuntu8</version_apache2>
 		<version_i2b2>1.8.1a</version_i2b2>
 		<version_p21_import_script>1.5.1</version_p21_import_script>
 
 		<!-- only for install-script.vm.md -->
-		<version_php>8.1</version_php>
-		<version_python>3.10.12</version_python>
-		<version_r>4.1.2</version_r>
+		<version_php>8.3</version_php>
+		<version_python>3.12.3</version_python>
+		<version_r>4.3.3</version_r>
 
 		<!-- urls for release and packages -->
 		<url_release_repo>https://www.na-register.de/software/repo</url_release_repo>
