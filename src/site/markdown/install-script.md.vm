@@ -181,7 +181,7 @@ Weiterhin ist es auch wichtig, die Felder für die Email-Konfiguration am Ende d
 
 Welche Wirkung die jeweiligen Felder haben, finden Sie in diesem Abschnitt in der Template-Datei:
 
-````
+```
 # Installation name, identifying this AKTIN instance
 local.cn=AKTIN DWH
 
@@ -290,7 +290,7 @@ mail.smtp.starttls.enable=true
 mail.smtp.timeout=10000
 mail.smtp.connectiontimeout=10000
 
-````
+```
 
 Für Kliniken, die die Root-ID aus dem Beispiel-CDA übernommen haben (z.B. mit einer E.Care-Schnittstelle) und für den Consent-Manager die Patientennummer verwenden (empfohlene Einstellung), müssen keine weiteren Änderungen vorgenommen werden. Die Einstellungen in `aktin.properties` sind bereits korrekt eingestellt.
 
