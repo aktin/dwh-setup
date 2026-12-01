@@ -30,7 +30,7 @@ Folgende Hardware wird für den AKTIN Server empfohlen:
 <br></br>
 
 <h4>Installation des Linuxservers</h4>
-Für den Betrieb des AKTIN-Applikationsservers benötigen Sie eine funktionierende Installation eines auf Linux basierenden Server-Betriebsystems. Es wird empfohlen, das von uns geteste Ubuntu Server 20.04 LTS einzusetzen. Bitte beachten Sie die Seite [Server-Installation](install-requirements.html) für eine schrittweise Durchführung der Installation.
+Für den Betrieb des AKTIN-Applikationsservers benötigen Sie eine funktionierende Installation eines auf Linux basierenden Server-Betriebsystems. Es wird empfohlen, das von uns geteste Ubuntu Server 24.04 LTS einzusetzen. Bitte beachten Sie die Seite [Server-Installation](install-requirements.html) für eine schrittweise Durchführung der Installation.
 <br></br>
 
 <h4>Neuinstallation des AKTIN-Applikationsservers</h4>

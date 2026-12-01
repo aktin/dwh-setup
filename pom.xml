@@ -4,7 +4,7 @@
 
 	<groupId>org.aktin.dwh</groupId>
 	<artifactId>server</artifactId>
-	<version>1.7rc1</version>
+	<version>1.8</version>
 
 	<name>AKTIN : DWH Server</name>
 	<description>Installation and updates for the AKTIN DWH Server</description>
@@ -12,32 +12,32 @@
 	<parent>
 		<groupId>org.aktin</groupId>
 		<artifactId>aktin</artifactId>
-		<version>0.12</version>
+		<version>0.13</version>
 	</parent>
 
 	<properties>
 		<!-- build versions -->
-		<version_dwh>1.7rc1</version_dwh>
+		<version_dwh>1.8</version_dwh>
 		<verison_dwh_ontology>0.15</verison_dwh_ontology>
-		<version_dwh_import>0.18</version_dwh_import>
+		<version_dwh_import>0.22</version_dwh_import>
 
 		<!-- version number to use in scripts -->
 		<version_java>11</version_java>
 		<version_wildfly>22.0.1.Final</version_wildfly>
-		<version_postgresql>14</version_postgresql>
+		<version_postgresql>16</version_postgresql>
 		<version_jdbc_driver>42.7.4</version_jdbc_driver>
-		<version_apache2>apache2 2.4.52-1ubuntu4</version_apache2>
+		<version_apache2>apache2 2.4.58-1ubuntu8</version_apache2>
 		<version_i2b2>1.8.1a</version_i2b2>
 		<version_p21_import_script>1.5.1</version_p21_import_script>
 
 		<!-- only for install-script.vm.md -->
-		<version_php>8.1</version_php>
-		<version_python>3.10.12</version_python>
-		<version_r>4.1.2</version_r>
+		<version_php>8.3</version_php>
+		<version_python>3.12.3</version_python>
+		<version_r>4.3.3</version_r>
 
 		<!-- urls for release and packages -->
 		<url_release_repo>https://www.na-register.de/software/repo</url_release_repo>
-		<url_i2b2_webclient>https://github.com/i2b2/i2b2-webclient/archive/v${version_i2b2}.0002.zip</url_i2b2_webclient>
+		<url_i2b2_webclient>https://github.com/i2b2/i2b2-webclient/archive/v${version_i2b2}.0001.zip</url_i2b2_webclient>
 		<url_wildfly>https://download.jboss.org/wildfly/${version_wildfly}/wildfly-${version_wildfly}.zip</url_wildfly>
 		<url_jdbc_driver>https://jdbc.postgresql.org/download/postgresql-${version_jdbc_driver}.jar</url_jdbc_driver>
 		<url_i2b2_war>https://www.na-register.de/software/repo/org/i2b2/${version_i2b2}/i2b2.war</url_i2b2_war>
