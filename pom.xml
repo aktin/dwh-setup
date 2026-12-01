@@ -4,7 +4,7 @@
 
 	<groupId>org.aktin.dwh</groupId>
 	<artifactId>server</artifactId>
-	<version>1.7rc1</version>
+	<version>1.8</version>
 
 	<name>AKTIN : DWH Server</name>
 	<description>Installation and updates for the AKTIN DWH Server</description>
@@ -12,14 +12,14 @@
 	<parent>
 		<groupId>org.aktin</groupId>
 		<artifactId>aktin</artifactId>
-		<version>0.12</version>
+		<version>0.13</version>
 	</parent>
 
 	<properties>
 		<!-- build versions -->
-		<version_dwh>1.7rc1</version_dwh>
+		<version_dwh>1.8</version_dwh>
 		<verison_dwh_ontology>0.15</verison_dwh_ontology>
-		<version_dwh_import>0.18</version_dwh_import>
+		<version_dwh_import>0.22</version_dwh_import>
 
 		<!-- version number to use in scripts -->
 		<version_java>11</version_java>
